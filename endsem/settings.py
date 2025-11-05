@@ -24,8 +24,8 @@ SECRET_KEY = 'django-insecure-i815%6jce1iwb*(e097!)5blqmgiw8&9-aklzrt=2i=-7v=4^k
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
+ALLOWED_HOSTS = ["127.0.0.1", "localhost"]
 
-ALLOWED_HOSTS = []
 
 
 # Application definition
@@ -85,13 +85,12 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'project_itw',
-        'USER': 'HARSHIT',
-        'PASSWORD': 'password',
+        'USER': 'root',
+        'PASSWORD': 'Ginni#123',
         'HOST': 'localhost',  # Change this to your MySQL server host
         'PORT': '3306',           # Use an empty string for the default MySQL port (3306)
     }
 }
-
 
 
 # Password validation
